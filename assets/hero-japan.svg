@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" fill="none">
+<defs>
+  <linearGradient id="sky" x1="550" y1="0" x2="550" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#D9ECFF" stop-opacity=".15"/><stop offset="1" stop-color="#8CBCEB" stop-opacity=".35"/></linearGradient>
+  <linearGradient id="mountain" x1="610" y1="150" x2="610" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".36" stop-color="#B7D5F4"/><stop offset="1" stop-color="#4389C9"/></linearGradient>
+  <linearGradient id="water" x1="550" y1="430" x2="550" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#75B0E5" stop-opacity=".42"/><stop offset="1" stop-color="#D9EDFF" stop-opacity=".1"/></linearGradient>
+</defs>
+<rect width="1100" height="560" fill="url(#sky)"/>
+<g stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1.5">
+<path d="M350 80 520 150 700 72 900 130 1060 55"/><path d="M420 220 590 180 780 220 970 175 1080 220"/><path d="M500 20 590 180 760 30 900 130"/>
+</g>
+<g fill="#fff" fill-opacity=".9"><circle cx="520" cy="150" r="5"/><circle cx="700" cy="72" r="4"/><circle cx="900" cy="130" r="5"/><circle cx="780" cy="220" r="4"/><circle cx="970" cy="175" r="4"/></g>
+<path d="M270 405 580 125 865 405H270Z" fill="url(#mountain)"/>
+<path d="m580 125 74 77-56-17-32 24-29-18-42 39 85-105Z" fill="#fff" fill-opacity=".94"/>
+<path d="m580 125 36 113-39-28-34 25 37-110Z" fill="#EAF5FF"/>
+<path d="M0 410c130-20 245-5 355-20 120-17 210-4 330 8 145 15 260-4 415-12v174H0V410Z" fill="url(#water)"/>
+<g fill="#315E89" fill-opacity=".7">
+<path d="M690 340h26v80h-26zM721 322h32v98h-32zM760 355h24v65h-24zM790 310h36v110h-36zM836 344h24v76h-24zM868 290h34v130h-34zM910 330h28v90h-28zM947 300h38v120h-38zM993 340h27v80h-27z"/>
+<path d="M680 370h350v50H680z" fill="#234D79"/>
+</g>
+<g stroke="#fff" stroke-opacity=".45"><path d="M0 455h1100M0 486h1100M0 520h1100"/><path d="M150 430v130M330 430v130M520 430v130M730 430v130M930 430v130"/></g>
+<path d="M1030 130h10v290h-10z" fill="#1F5A94" fill-opacity=".7"/><path d="M1009 130h52l-26-48-26 48Z" fill="#1F5A94" fill-opacity=".7"/><path d="M1018 160h34M1018 195h34M1018 230h34M1018 265h34M1018 300h34M1018 335h34" stroke="#D9ECFF" stroke-width="3" stroke-opacity=".8"/>
+</svg>
